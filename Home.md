@@ -1,3 +1,5 @@
 Automatically calculates the maximum speed a video can play at without needing to buffer, and how much time ahead of the current time is buffered (divided by the current playbackRate).
  
 Enter a new speed into or scroll over the bar to set the max speed when fast forwarding, and then press the grey button. Press again to play at normal speed.
+
+The first two buttons seek backwards and forwards by a specified number of seconds.
