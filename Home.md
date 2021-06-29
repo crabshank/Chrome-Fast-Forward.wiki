@@ -3,3 +3,5 @@ Automatically calculates the maximum speed a video can play at without needing t
 Enter a new speed into or scroll over the bar to set the max speed when fast forwarding, and then press the grey button. Press again to play at normal speed.
 
 The first two buttons seek backwards and forwards by a specified number of seconds.
+
+N.B. The blacklist applies to the video's window's url, so if the video is in a frame, it will check against the frame's url (src) and not the top level window's.
