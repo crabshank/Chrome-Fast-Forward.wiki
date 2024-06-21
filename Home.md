@@ -8,6 +8,6 @@ The progress (purple, green and blue) bar (canvas), shows buffered ranges in pur
 
 Scrolling the wheel over the progress bar triggers a skip ahead by x secs/%.
 
-Clicking the progress bar takes you to the time shown by its tooltip.
+Clicking (and dragging) the progress bar takes you to the time shown by the div by the red input area; unless you are also holding down Ctrl, in which case you can set the target speed (in the red input area; previewed in the div by the red input area).
 
 N.B. The blacklist applies to the video's window's url, so if the video is in a frame, it will check against the frame's url (src) and not the top level window's.
